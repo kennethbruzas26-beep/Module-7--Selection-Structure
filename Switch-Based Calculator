@@ -1,0 +1,40 @@
+
+
+#include <stdio.h>
+
+Int main(void) {
+    Double num1, num2;
+    Char op;
+
+    Printf(“Enter first number: “);
+    Scanf(“%lf”, &num1);
+    Printf(“Enter second number: “);
+    Scanf(“%lf”, &num2);
+    Printf(“Enter operator (+, -, *, /): “);
+    Scanf(“ %c”, &op);
+
+    Switch (op) {
+        Case ‘+’:
+            Printf(“Result: %.0f + %.0f = %.0f\n”, num1, num2, num1 + num2);
+            Break;
+        Case ‘-‘:
+            Printf(“Result: %.0f - %.0f = %.0f\n”, num1, num2, num1 – num2);
+            Break;
+        Case ‘*’:
+            Printf(“Result: %.0f * %.0f = %.0f\n”, num1, num2, num1 * num2);
+            Break;
+        Case ‘/’:
+            If (num2 == 0.0) {
+                Printf(“Error: Division by zero is not allowed.\n”);
+            } else {
+                Printf(“Result: %.2f / %.2f = %.2f\n”, num1, num2, num1 / num2);
+            }
+            Break;
+        Default:
+            Printf(“Error: Invalid operator.\n”);
+            Break;
+    }
+
+    Return 0;
+}
+
